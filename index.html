@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#514638"><meta name="description" content="A personal Bible journal for Scripture, prayer, study and spiritual growth.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg">
+<link rel="apple-touch-icon" href="icon.svg"><title>My Bible Journal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">YOUR PERSONAL FAITH JOURNEY</div>
+  <h1>My Bible Journal</h1><p class="tagline">Growing deeper. Walking closer.</p>
+  <div class="hero-small">AMPLIFIED BIBLE · HEBREW · GREEK · PRAYER</div>
+</header>
+<nav class="tabs" aria-label="Main navigation">
+  <button data-page="home" class="active">Home</button><button data-page="study">Bible Study</button>
+  <button data-page="journal">Journal</button><button data-page="prayer">Prayer</button>
+  <button data-page="fast">Fast & Pray</button><button data-page="settings">My Journey</button>
+</nav>
+<main>
+<section id="home" class="page active">
+  <div class="eyebrow">YOUR DAILY TIME WITH GOD</div><h2>Welcome to your quiet place.</h2>
+  <p class="muted">There is no pressure to catch up. Just start where you are.</p>
+  <article class="verse"><div class="eyebrow">VERSE TO REFLECT ON · PSALM 119:105</div>
+  <blockquote>“Your word is a lamp to my feet and a light to my path.”</blockquote>
+  <p>Read the full verse in your AMP Bible. Where do you need God's guidance today?</p></article>
+  <h3>Today's quiet time</h3><ol><li>Read Psalm 23 slowly.</li><li>Write down one thing that stands out.</li><li>Explore an original Hebrew word.</li><li>Talk to God about what is on your heart.</li></ol>
+  <label for="feeling">How are you arriving today?</label>
+  <select id="feeling"><option>Seeking direction</option><option>Grateful</option><option>Overwhelmed</option><option>Wanting to grow</option><option>Feeling distant</option><option>Peaceful</option></select>
+  <button class="primary" data-go="study">Begin today's Bible study →</button>
+</section>
+<section id="study" class="page">
+  <h2>Explore the Word</h2><p class="muted">Read, understand, investigate and apply.</p>
+  <label for="passage">Choose a passage</label><select id="passage"><option>Psalm 23</option><option>John 1:1–14</option><option>Romans 8</option><option>Proverbs 3:1–12</option><option>Isaiah 40</option><option>Matthew 6</option><option>Isaiah 58</option><option>Genesis 1</option></select>
+  <article class="panel"><span class="pill">AMP study workflow</span><h3 id="passageTitle">Psalm 23</h3>
+  <p>Read this passage in your Amplified Bible, then work through:</p>
+  <ol><li>What is happening in this passage?</li><li>What does it reveal about God's character?</li><li>What words or phrases stand out?</li><li>How can I apply this to my life?</li></ol></article>
+  <h3>Original-language discovery</h3>
+  <label for="word">Choose a word to explore</label><select id="word">
+  <option value="agape">Agape — Love</option><option value="shalom">Shalom — Peace</option><option value="chesed">Chesed — Steadfast love</option><option value="ruach">Ruach — Spirit / breath</option><option value="logos">Logos — Word</option><option value="pistis">Pistis — Faith</option><option value="emet">Emet — Truth / faithfulness</option>
+  </select>
+  <article class="panel word-card"><div id="original" class="original">ἀγάπη</div><h3 id="wordName">Agape · Greek</h3><p id="wordMeaning">Love, goodwill and self-giving care. Explore its use in John 3:16 and 1 Corinthians 13.</p><p class="muted small">Introductory gloss only. A full word study should check the word's grammatical form, context, usage and lexicon entries; a root meaning alone does not determine a verse's meaning.</p></article>
+  <label for="studyNotes">My study notes</label><textarea id="studyNotes" rows="5" placeholder="What did you discover? What questions do you have?"></textarea>
+  <button class="primary" id="saveStudy">Save study notes</button>
+</section>
+<section id="journal" class="page">
+  <h2>My private journal</h2><p class="muted">Be honest. There are no right or wrong answers here.</p>
+  <label for="journalDate">Date</label><input type="date" id="journalDate">
+  <label for="journalMood">How am I feeling?</label><select id="journalMood"><option>Peaceful</option><option>Grateful</option><option>Overwhelmed</option><option>Anxious or worried</option><option>Discouraged</option><option>Hopeful</option><option>Hard to explain</option></select>
+  <label for="heart">What is on my heart?</label><textarea id="heart" rows="4" placeholder="My thoughts, worries, questions and feelings..."></textarea>
+  <label for="learned">What did I learn from Scripture?</label><textarea id="learned" rows="3" placeholder="A verse, a thought, something that touched me..."></textarea>
+  <label for="thanks">What am I grateful for?</label><textarea id="thanks" rows="3" placeholder="Even the smallest things count..."></textarea>
+  <label for="surrender">What do I want to surrender to God?</label><textarea id="surrender" rows="3" placeholder="Lord, today I give You..."></textarea>
+  <button class="primary" id="saveJournal">Save journal entry</button>
+  <h3>My saved entries</h3><div id="journalEntries" class="entry-list"></div>
+</section>
+<section id="prayer" class="page">
+  <h2>My prayer room</h2><p class="muted">Come as you are. You don't need perfect words.</p>
+  <div class="verse"><p>“Do not be anxious about anything, but in everything, by prayer and petition, with thanksgiving, present your requests to God.”</p><strong>Philippians 4:6–7</strong></div>
+  <label for="request">My prayer request</label><textarea id="request" rows="4" placeholder="Dear Lord, today I want to pray about..."></textarea>
+  <button class="primary" id="addPrayer">Add prayer request</button>
+  <h3>Things I'm praying about</h3><div id="prayerEntries" class="entry-list"></div>
+  <h3>Answered prayers & praise</h3><p class="muted small">Mark a request as answered or add a praise note when you want to remember what happened.</p>
+  <label for="praise">A praise or answered-prayer note</label><textarea id="praise" rows="3" placeholder="Today I want to remember..."></textarea>
+  <button id="addPraise">Save praise note</button><div id="praiseEntries" class="entry-list"></div>
+</section>
+<section id="fast" class="page">
+  <h2>Fasting & Prayer School</h2><span class="pill">Beginner pathway</span>
+  <p>Fasting is an intentional act of setting something aside to seek God through prayer and His Word. It is not a way of earning God's love.</p>
+  <h3>Your four learning stages</h3><div id="fastStages" class="checklist"></div>
+  <h3>Start gently</h3><p class="muted">Choose a non-food fast or a dedicated prayer retreat first. Food fasting is optional and is not appropriate for everyone.</p>
+  <label for="fastType">My chosen practice</label><select id="fastType"><option>Social media / entertainment fast</option><option>Dedicated prayer retreat</option><option>Reduce optional distractions</option><option>Food fast — only after medical guidance</option></select>
+  <label for="fastFocus">My prayer focus</label><textarea id="fastFocus" rows="3" placeholder="What am I seeking God about?"></textarea>
+  <label for="fastReflection">What am I learning?</label><textarea id="fastReflection" rows="3" placeholder="What is Scripture teaching me?"></textarea>
+  <button class="primary" id="saveFast">Save my fasting reflection</button>
+  <h3>Monthly prayer themes</h3><div class="panel"><p><b>January</b> — Surrender and new beginnings</p><p><b>February</b> — Drawing closer to God</p><p><b>March</b> — Wisdom and direction</p><p><b>April</b> — Forgiveness and healing</p><p><b>May</b> — Family and children</p><p><b>June</b> — Spiritual growth</p><p><b>July</b> — Trusting God's timing</p><p><b>August</b> — Understanding God's Word</p><p><b>September</b> — Gratitude</p><p><b>October</b> — Identity in Christ</p><p><b>November</b> — Strength and perseverance</p><p><b>December</b> — Reflection and thanksgiving</p></div>
+  <div class="notice"><b>Health comes first.</b> Food fasting can affect blood sugar, hydration and medication. If you have a medical condition, take medication, are pregnant, or have a history of disordered eating, consult a healthcare professional before attempting a food fast. A non-food fast can be a meaningful alternative.</div>
+</section>
+<section id="settings" class="page">
+  <h2>My journey with God</h2><p class="muted">Your journal belongs to you. Choose the atmosphere that helps you feel at home.</p>
+  <h3>Choose your theme</h3><div class="themes">
+    <button data-theme="earth"><i style="background:#eee6d8"></i>Quiet Earth</button><button data-theme="rose"><i style="background:#f1e2e3"></i>Grace</button>
+    <button data-theme="blue"><i style="background:#dfe8ef"></i>Deep Waters</button><button data-theme="terracotta"><i style="background:#ead9cb"></i>Desert Bloom</button>
+    <button data-theme="lavender"><i style="background:#e9e3f0"></i>Stillness</button><button data-theme="classic"><i style="background:#e7dccb"></i>The Secret Place</button>
+  </div>
+  <h3>Your progress</h3><div id="stats" class="panel"></div>
+  <h3>Your data</h3><p class="muted small">Your entries are stored on this device/browser. They are not uploaded to an account or cloud. Export a backup regularly, especially before changing phones or clearing browser data.</p>
+  <button id="exportData" class="primary">Export my journal backup</button><label class="file-label">Restore a backup<input id="importData" type="file" accept="application/json"></label>
+  <button id="installApp" hidden>Install app on this phone</button>
+  <div class="notice">For privacy, protect your phone with a screen lock. This first edition has no account login or cloud synchronisation.</div>
+</section>
+</main>
+<footer>Grace for today. Strength for tomorrow. ♡</footer>
+<script src="app.js"></script>
+</body></html>
