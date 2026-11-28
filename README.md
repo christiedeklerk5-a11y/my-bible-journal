@@ -1,35 +1,22 @@
 # My Bible Journal — Personal Edition
 
-This is a mobile-first Progressive Web App (PWA) starter project.
+A mobile-first Progressive Web App (PWA) starter for personal Scripture reading, journaling, prayer, Bible study and a beginner fasting pathway.
 
-## Included
-- Daily reflection and reading prompts
-- Journal entries stored in the browser on this device
-- Prayer requests, answered-prayer marking and praise notes
-- Bible study notes and introductory Hebrew/Greek word cards
-- Beginner fasting and prayer pathway
-- Six colour themes
-- JSON export and restore
-- Basic offline app shell via service worker
+## Version 2 update
+- Adds standard 192×192 and 512×512 PNG app icons for Android installation.
+- Adds PWA `id` and `scope` metadata.
+- Updates the service-worker cache so the new files are available offline after the next visit.
+- Keeps existing journal, prayer, study, theme and fasting data structure compatible.
 
-## Important limitations
-- This starter does **not** include the full Amplified Bible text. Use a licensed AMP source or an authorised Bible API/provider and follow its display, attribution and usage rules before adding the text.
-- The original-language cards are introductory glosses, not a substitute for lexicons, grammar, or contextual exegesis. The app's next content phase should add carefully sourced entries with Strong's identifiers, morphology, pronunciation and contextual usage.
-- Data is stored locally in the browser's localStorage. It is not encrypted, synced, or backed up automatically. Export backups regularly. Clearing browser data or changing devices can remove entries.
-- The app has no login, cloud database, or multi-device sync yet.
+## Publish on GitHub Pages
+1. Upload the **contents** of this folder to the root of the `my-bible-journal` repository, replacing files with the same names.
+2. Confirm `icon-192.png` and `icon-512.png` are uploaded alongside `index.html`.
+3. Keep GitHub Pages set to branch `main`, folder `/ (root)`.
+4. Open the site in Chrome and refresh. If an old version remains, close the tab, reopen the site, and refresh again so the updated service worker can activate.
+5. Open Chrome's menu and look for **Install app**. If Chrome still only offers a shortcut, use **Create shortcut** while we check device/browser install criteria.
 
-## Run locally
-For a quick preview, open `index.html` in a browser. Some PWA features require HTTPS or localhost.
-
-## Install on Android
-1. Publish this folder to a static hosting service that provides HTTPS (for example, a private GitHub Pages or other HTTPS host).
-2. Open the hosted URL in Chrome on Android.
-3. Use Chrome's menu and choose **Install app** or **Add to Home screen**.
-4. Keep the URL private if you want this to remain a personal app. Do not publish private journal entries; they remain in your browser storage.
-
-## Next production steps
-1. Choose an authorised AMP text provider/licence.
-2. Add a secure backend, user authentication and encrypted transport for cross-device sync.
-3. Add an optional app lock and a clear privacy policy before sharing with anyone.
-4. Build the complete book-by-book Bible curriculum and properly referenced Greek/Hebrew word studies.
-5. Test backups, restore, offline use and accessibility on the target Android device.
+## Important privacy and content notes
+- Journal entries are stored locally in this browser on this device. They are not encrypted, synced or automatically backed up. Export a backup regularly.
+- The starter does not include the full Amplified Bible text. Use an authorised AMP source/provider and follow its licensing and attribution requirements.
+- Hebrew and Greek word cards are introductory glosses, not a substitute for lexicons, grammar or contextual study.
+- Food fasting is optional and may not be appropriate for everyone. Seek medical advice where relevant; non-food fasts are valid alternatives.
